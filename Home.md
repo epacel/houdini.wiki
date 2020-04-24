@@ -1,1 +1,1 @@
-Welcome to the houdini wiki!
+* [Vex Snippet](https://github.com/epacel/houdini/wiki/Vex-Snippets)
